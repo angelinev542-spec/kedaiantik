@@ -1,26 +1,26 @@
-body {
+.body {
     font-family: Arial;
     background-color: #f5f5f5;
     margin: 20px;
 }
 
-h1 {
+.h1 {
     color: darkblue;
 }
 
-nav {
+.nav{
     margin-bottom: 20px;
 }
 
-a {
+.a  {
     text-decoration: none;
     color: blue;
 }
 
-img {
+.img{
     border: 2px solid black;
 }
 
-footer {
+.footer {
     margin-top: 30px;
 }
